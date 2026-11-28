@@ -6,6 +6,10 @@ per-client limits and daily budgets across replicas, and records every call's to
 decision. It ships with PostgreSQL and Redis for multi-replica operation, Prometheus metrics and a Grafana dashboard,
 and an offline lab that trains and evaluates an ML router.
 
+**[▶ Demo video (1 min)](https://drive.google.com/file/d/1EL4E7kpm1b9NwMxZKVpRxc1IzdKutJwF/view?usp=sharing)**: a
+request whose primary provider (Groq) fails is answered automatically through OpenRouter, then the request log
+shows the fallback, latency, tokens and cost. Real provider calls, run locally.
+
 ```python
 from openai import OpenAI
 
